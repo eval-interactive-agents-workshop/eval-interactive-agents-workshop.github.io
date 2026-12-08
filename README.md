@@ -6,7 +6,7 @@ A small static website for the NeurIPS 2026 Workshop on Evaluation of Interactiv
 
 - `index.html` contains all page content.
 - `styles.css` contains the colors, type, layout, and mobile styles.
-- `script.js` contains the mobile navigation behavior.
+- `script.js` contains the mobile navigation behavior and the accepted-papers filter.
 - `assets/organizers/` contains local copies of the organizer headshots.
 - `assets/speakers/` contains local speaker portraits and a source record in its `README.md`.
 
