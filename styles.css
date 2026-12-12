@@ -77,8 +77,8 @@ main,
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 20px;
-  font-size: 0.83rem;
+  gap: 16px;
+  font-size: 0.8rem;
   font-weight: 700;
 }
 
