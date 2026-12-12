@@ -333,9 +333,27 @@ h2 {
   scroll-margin-top: 20px;
 }
 
-#poster-instructions + .cfp-list {
-  max-width: 760px;
-  margin-bottom: 40px;
+.poster-info {
+  margin: 0 0 40px;
+  border-top: 1px solid var(--line);
+}
+
+.poster-info div {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  column-gap: 24px;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.poster-info dt {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.poster-info dd {
+  margin: 0;
+  text-wrap: pretty;
 }
 
 .paper-filter {
@@ -636,6 +654,11 @@ h2 {
   .schedule-table th,
   .schedule-table td { padding: 9px 8px; }
   .schedule-table tr > :first-child { padding-right: 10px; font-size: 0.9rem; }
+
+  .poster-info div {
+    grid-template-columns: 1fr;
+    padding: 10px 8px;
+  }
 
   .paper-filter input { flex-basis: 100%; }
 
