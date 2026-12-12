@@ -326,6 +326,18 @@ h2 {
   background: #f4f4f4;
 }
 
+#poster-instructions {
+  margin: 0 0 16px;
+  color: var(--navy);
+  font-size: 1.25rem;
+  scroll-margin-top: 20px;
+}
+
+#poster-instructions + .cfp-list {
+  max-width: 760px;
+  margin-bottom: 40px;
+}
+
 .paper-filter {
   display: flex;
   flex-wrap: wrap;
