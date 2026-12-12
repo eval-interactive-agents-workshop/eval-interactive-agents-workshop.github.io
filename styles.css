@@ -77,8 +77,8 @@ main,
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 22px;
-  font-size: 0.87rem;
+  gap: 18px;
+  font-size: 0.8rem;
   font-weight: 700;
 }
 
@@ -275,6 +275,12 @@ h2 {
 }
 
 .speakers-grid article { min-width: 0; }
+
+/* Each panelist card is as wide as one of the five speaker columns, at every screen width. */
+.panelists-grid {
+  grid-auto-columns: max(8.5rem, calc((100% - 4 * clamp(14px, 1.7vw, 22px)) / 5));
+  justify-content: start;
+}
 
 .speakers-grid h3,
 .organizer-grid h3 {
@@ -508,6 +514,7 @@ h2 {
   border-radius: 4px;
 }
 
+.panelists-grid img[src$="zachary-wojtowicz.jpg"] { object-position: center 18%; }
 .organizer-grid article:nth-child(4) img { object-position: center; }
 .organizer-grid article:nth-child(6) img { object-position: center 35%; }
 .organizer-grid article:nth-child(3) img { object-position: center 18%; }
@@ -593,6 +600,7 @@ h2 {
     align-items: stretch;
     gap: 0;
     padding: 10px 0 16px;
+    font-size: 0.87rem;
   }
 
   .site-nav.is-open { display: flex; }
