@@ -77,8 +77,8 @@ main,
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 18px;
-  font-size: 0.8rem;
+  gap: 20px;
+  font-size: 0.83rem;
   font-weight: 700;
 }
 
@@ -268,19 +268,11 @@ h2 {
 
 .speakers-grid {
   display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(8.5rem, 1fr);
-  gap: clamp(14px, 1.7vw, 22px);
-  overflow-x: auto;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 34px clamp(14px, 1.7vw, 22px);
 }
 
 .speakers-grid article { min-width: 0; }
-
-/* Each panelist card is as wide as one of the five speaker columns, at every screen width. */
-.panelists-grid {
-  grid-auto-columns: max(8.5rem, calc((100% - 4 * clamp(14px, 1.7vw, 22px)) / 5));
-  justify-content: start;
-}
 
 .speakers-grid h3,
 .organizer-grid h3 {
@@ -514,7 +506,7 @@ h2 {
   border-radius: 4px;
 }
 
-.panelists-grid img[src$="zachary-wojtowicz.jpg"] { object-position: center 18%; }
+.speakers-grid img[src$="zachary-wojtowicz.jpg"] { object-position: center 18%; }
 .organizer-grid article:nth-child(4) img { object-position: center; }
 .organizer-grid article:nth-child(6) img { object-position: center 35%; }
 .organizer-grid article:nth-child(3) img { object-position: center 18%; }
@@ -622,6 +614,7 @@ h2 {
   .about { gap: 18px; }
   .about h2 { position: static; }
 
+  .speakers-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .organizer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -648,6 +641,8 @@ h2 {
 
   .call-layout { gap: 38px; }
   .dates dl div { grid-template-columns: 1fr; gap: 3px; }
+
+  .speakers-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
   .speakers-grid,
   .organizer-grid { gap: 28px 14px; }
