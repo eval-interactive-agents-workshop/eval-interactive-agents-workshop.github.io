@@ -319,6 +319,14 @@ h2 {
   font-variant-numeric: tabular-nums;
 }
 
+.talk-title {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
 .schedule-table .lunch-break {
   color: #6e6e6e;
   background: #f4f4f4;
